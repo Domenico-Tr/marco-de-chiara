@@ -351,7 +351,7 @@
   },
   {
     "titolo": "Face ",
-    "immagine": "/img/img1545.jpeg",
+    "immagine": "/img/img-8820.jpeg",
     "categoria": "Sculture",
     "anno": 2025,
     "tecnica": "Gesso -acrcilico -smalto ",
@@ -363,7 +363,7 @@
   },
   {
     "titolo": "Onore ",
-    "immagine": "/img/img-8108.png",
+    "immagine": "/img/img-8821.jpeg",
     "categoria": "Sculture",
     "anno": 2025,
     "tecnica": "Gesso -acrilico -smalto ",
@@ -375,7 +375,7 @@
   },
   {
     "titolo": "Kore",
-    "immagine": "/img/img8759.jpeg",
+    "immagine": "/img/img-8819.jpeg",
     "categoria": "Sculture",
     "anno": 2025,
     "tecnica": "Gesso -acrilico -smalto",
@@ -558,6 +558,15 @@
     "tecnica": "Extra materiali -acrilico-",
     "misure": "30x50",
     "descrizione": " L'intreccio fitomorfo e le foglie essiccate trasformano il volto in un essere silvestre e arcaico, sospeso tra mimetismo naturale e presenza ancestrale.",
+    "stato": "Disponibile",
+    "inEvidenza": false
+  },
+  {
+    "titolo": "Premi ",
+    "immagine": "/img/img-8822.jpeg",
+    "categoria": "Sculture",
+    "anno": 2025,
+    "descrizione": "Set di sculture ideate su commissione per premiare gli artisti individuali per l’evento movie Eboli ",
     "stato": "Disponibile",
     "inEvidenza": false
   }
