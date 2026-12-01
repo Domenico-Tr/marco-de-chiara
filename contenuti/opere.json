@@ -494,5 +494,38 @@
     "descrizione": "Set di maschere realizzate interamente a mano leggere ed uniche per travestimenti o spettacoli teatrali ",
     "stato": "Disponibile",
     "inEvidenza": true
+  },
+  {
+    "titolo": "L’eco dí pulcinella ",
+    "immagine": "/img/img-8815.jpeg",
+    "categoria": "Accessori artistici",
+    "anno": 2025,
+    "tecnica": "Extra materiali -acrilico-",
+    "misure": "25x18",
+    "descrizione": "Il rosso profondo e i volumi marcati richiamano la forza teatrale, grottesca e archetipica della maschera tradizionale.",
+    "stato": "Riservata",
+    "inEvidenza": false
+  },
+  {
+    "titolo": "Custode della cenere ",
+    "immagine": "/img/img-8817.jpeg",
+    "categoria": "Accessori artistici",
+    "anno": 2022,
+    "tecnica": "Extra materiali -acrilico-",
+    "misure": "25x18",
+    "descrizione": "La superficie screpolata e carbonizzata attraversata da venature rosse ricorda una crosta vulcanica o una materia antica che pulsa sotto la cenere.",
+    "stato": "Riservata",
+    "inEvidenza": false
+  },
+  {
+    "titolo": "Corna d’istinto ",
+    "immagine": "/img/img-8811.jpeg",
+    "categoria": "Accessori artistici",
+    "anno": 2024,
+    "tecnica": "Extra materiali -acrilico-",
+    "misure": "25x16",
+    "descrizione": "Minimali ed essenziali rispetto alle maschere complete, questi due corni a elica sembrano spuntare come un'estensione primitiva e tagliente della mente.",
+    "stato": "Disponibile",
+    "inEvidenza": false
   }
 ]
