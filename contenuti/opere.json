@@ -538,5 +538,16 @@
     "descrizione": "I toni caldi della terra bruciata, la chioma folta e l'espressione aggrottata evocano una figura mitica e primordiale, legata alla materia cruda e all'irruenza.",
     "stato": "Venduta",
     "inEvidenza": false
+  },
+  {
+    "titolo": "Il patto ",
+    "immagine": "/img/img-8812.jpeg",
+    "categoria": "Accessori artistici",
+    "anno": 2025,
+    "tecnica": "Extra materiali -acrilico-",
+    "misure": "20x30",
+    "descrizione": "Il contrasto tra la quiete marmorea/neutra del busto e l'energia scattante, squamata e verde del serpente crea una tensione tra immobilità e impulso vitale.",
+    "stato": "Disponibile",
+    "inEvidenza": false
   }
 ]
