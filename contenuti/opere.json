@@ -363,6 +363,7 @@
   },
   {
     "titolo": "Onore ",
+    "immagine": "/img/img-8108.png",
     "categoria": "Sculture",
     "anno": 2025,
     "tecnica": "Gesso -acrilico -smalto ",
@@ -485,12 +486,13 @@
   },
   {
     "titolo": "Maschera ",
-    "immagine": "/img/img8113-1.jpeg",
+    "immagine": "/img/img-8814.jpeg",
     "categoria": "Accessori artistici",
-    "anno": 2024,
+    "anno": 2024.5,
     "tecnica": "Extra materiali -acrilico-",
     "misure": "25x18",
-    "stato": "Venduta",
-    "inEvidenza": false
+    "descrizione": "Set di maschere realizzate interamente a mano leggere ed uniche per travestimenti o spettacoli teatrali ",
+    "stato": "Disponibile",
+    "inEvidenza": true
   }
 ]
